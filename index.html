@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breeze Property Bali | Coming soon</title>
+<meta name="description" content="Villas, land and hotels for sale and rent across Bali. Breeze Property Bali is coming soon.">
+<link rel="canonical" href="https://breezepropertybali.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://breezepropertybali.com/">
+<meta property="og:title" content="Breeze Property Bali">
+<meta property="og:description" content="Villas, land and hotels for sale and rent across Bali. Coming soon.">
+<meta property="og:image" content="https://breezepropertybali.com/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="geist.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: Geist; src: url(geist.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: clamp(32px, 6vw, 110px); padding: 0 clamp(24px, 7vw, 128px); background: #fff; color: #2b211a; font: 400 1.06rem/1.6 Geist, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+.words { display: flex; flex-direction: column; justify-content: space-between; gap: 32px; padding: clamp(28px, 5.5svh, 56px) 0; }
+.name { color: #6b472d; font-size: 1.3rem; font-weight: 600; letter-spacing: -0.02em; }
+h1 { font-size: clamp(3.4rem, 8.2vw, 8.4rem); font-weight: 500; line-height: 0.94; letter-spacing: -0.055em; }
+.words div p { max-width: 27em; margin-top: clamp(20px, 3.5svh, 34px); font-size: clamp(1.06rem, 1.35vw, 1.3rem); line-height: 1.5; color: #5d4f44; text-wrap: pretty; }
+small { color: #6a5d52; font-size: 0.88rem; }
+/* the arch of our own door, opening from the middle */
+figure { align-self: end; height: min(92svh, 62vw); aspect-ratio: 0.66; }
+picture { display: block; height: 100%; border-radius: 50% 50% 0 0 / 33% 33% 0 0; overflow: hidden; background: #cfe3e6; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 42% 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  picture { animation: open 1.5s 0.15s cubic-bezier(0.7, 0, 0.15, 1) both; }
+  img { animation: near 2.2s 0.15s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  @keyframes open { from { clip-path: inset(0 50%); } to { clip-path: inset(0 0); } }
+  @keyframes near { from { transform: scale(1.12); } }
+}
+@media (max-aspect-ratio: 1/1) {
+  body { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; padding: 0 24px; }
+  .words { gap: 26px; padding: 24px 0 28px; } small { display: none; }
+  h1 { font-size: clamp(3.2rem, 17vw, 7.5rem); }
+  figure { width: min(100%, 560px); height: auto; min-height: 300px; aspect-ratio: auto; align-self: stretch; justify-self: center; } figure picture { height: 100%; min-height: 300px; border-radius: 50% 50% 0 0 / min(46%, 210px) min(46%, 210px) 0 0; } figure { position: relative; } picture { position: absolute; inset: 0; }
+}
+@media (max-height: 520px) and (min-aspect-ratio: 1/1) { h1 { font-size: 3.2rem; } figure { height: 94svh; } .words { gap: 14px; padding: 18px 0; } }
+</style>
+</head>
+<body>
+<main class="words">
+  <p class="name">Breeze Property Bali</p>
+  <div><h1>Coming soon</h1><p>Villas, land and hotels for sale and rent across Bali, with the real price and the type of title on every listing.</p></div>
+  <small>&copy; 2026 Breeze Property Bali</small>
+</main>
+<figure><picture><source media="(max-width: 760px)" srcset="uluwatu-s.webp"><img src="uluwatu.webp" width="1350" height="1800" alt="Ocean cliffs at Uluwatu, Bali, behind bougainvillea in bloom" fetchpriority="high"></picture></figure>
+</body>
+</html>
